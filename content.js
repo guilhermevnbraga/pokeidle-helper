@@ -237,6 +237,10 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     const opt = (s, list) => { list.forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; s.append(o); }); return s; };
     const MODES = ['capture', 'potions', 'eterna', 'hunt'];
     const p = el('div'); p.id = 'pkbot-panel';
+    // botão de resgate: só aparece com o painel escondido (sem depender de Alt+P, que o navegador remoto pode interceptar)
+    const handle = el('button', null, 'PK'); handle.id = 'pkbot-handle'; handle.title = 'Mostrar o PokeIdle Helper';
+    handle.style.cssText = 'position:fixed;left:0;top:50%;z-index:2147483647;display:none;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:1px solid rgba(255,255,255,.2);border-radius:0 8px 8px 0;background:rgba(14,17,27,.92);color:#e8ebf4;font:700 11px system-ui,sans-serif;cursor:pointer;opacity:.7';
+    handle.onclick = () => { u.hidden = false; u.min = false; saveUI(); render(); };
 
     // ----- cabeçalho (arrastável): status + pausa/retoma + minimizar + esconder -----
     const head = el('div', 'pkb-head');
@@ -436,6 +440,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     const render = () => {
       if (!panes[u.tab]) u.tab = 'auto';
       p.classList.toggle('pk-oculto', u.hidden); p.classList.toggle('pkb-min', u.min); p.style.display = u.hidden ? 'none' : 'flex';
+      handle.style.display = u.hidden ? 'flex' : 'none';
       for (const [key] of TABS) { panes[key].hidden = key !== u.tab; tabBtns[key].classList.toggle('pkb-active', key === u.tab); }
       renderStatus();
       place();
@@ -455,7 +460,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     head.ondblclick = () => { u.min = !u.min; saveUI(); render(); };
     addEventListener('keydown', e => { if (e.altKey && !e.ctrlKey && !e.metaKey && e.key.toLowerCase() === 'p') { u.hidden = !u.hidden; saveUI(); render(); } });
     addEventListener('resize', place);
-    document.body.append(p); render();
+    document.body.append(p, handle); render();
   }
 
   // ---------- helpers do jogo ----------
