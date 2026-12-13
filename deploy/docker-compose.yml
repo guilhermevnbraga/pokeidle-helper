@@ -9,6 +9,10 @@ services:
     security_opt:
       - seccomp:unconfined          # exigido pelo Chromium dentro do Docker
     shm_size: "512m"
+    ulimits:
+      core:
+        soft: 0
+        hard: 0
     mem_limit: ${MEM_LIMIT:-2800m}  # com CT de 4 GB no Proxmox, pode subir para 3500m no .env
     environment:
       - PUID=1000
