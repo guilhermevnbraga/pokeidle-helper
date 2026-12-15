@@ -22,3 +22,4 @@ Leia este arquivo **antes** de usar o MCP do navegador. Acrescente novas armadil
 - **Em combate ao trocar hunt:** o jogo exibe toast `"Em combate — espere Xs"`; respeitar o cooldown, nunca clicar em "Desistir do Combate".
 - **RMT re-renderiza `#modal-corpo` ao clicar filtros:** botões `.cm-filtro`, `.cm-moeda` e `.cmp-op` recriam nós do DOM — sempre re-consultar elementos após cada clique e checar `.cm-preco.orb` (Gemas) vs sem `.orb` (Coins).
 - **Market re-renderiza `#mk-corpo` em cada tick de `gold`/`balls`/`items`:** `atualizarMarket()` chama `pintarMarket()` (`host.innerHTML = ''`) e lembra `abaMarket` (`compra` vs `pokemons`) — sempre garantir `[data-aba="compra"]` e re-consultar `.mk-card` antes de clicar `.mk-acao` e ao confirmar estoque.
+- **CSP `worker-src 'self'` (desde dez/2026):** `new Worker(blob:)` não lança, falha async em `onerror`; sempre ter fallback (sleep/tick presos deixam `busy=true`). Em aba oculta o `fps.js` perde o despertador.
