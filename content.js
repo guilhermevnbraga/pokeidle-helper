@@ -3517,17 +3517,32 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
   try { navigator.locks.request('pkbot-keepalive', () => new Promise(() => {})); } catch (e) {}
   addEventListener('pointerdown', () => { if (st.keepalive && (!audioCtx || audioCtx.state !== 'running')) startAudio(); }, true);
   function startTimer() {
+    // A CSP do jogo (worker-src 'self') bloqueia Workers via blob: — o construtor não lança, o erro chega
+    // assíncrono em onerror. Sem fallback o sleep() nunca resolvia e o flag `busy` travava tudo.
+    let alive = false, fell = false;
+    const fallback = why => {
+      if (fell) return; fell = true;
+      try { _timerWorker && _timerWorker.terminate(); } catch (e) {}
+      _timerWorker = null;
+      for (const r of _sleepPend.values()) r(); // libera quem já estava esperando no Worker morto
+      _sleepPend.clear();
+      setInterval(tick, 1000);
+      log('timer: setInterval (' + why + '; pode ser limitado em aba oculta)');
+    };
     try {
       const code = 'setInterval(()=>postMessage({tick:1}),1000);onmessage=e=>{const d=e.data;if(d&&d.id)setTimeout(()=>postMessage({id:d.id}),d.ms);};';
       const w = new Worker(URL.createObjectURL(new Blob([code], { type: 'text/javascript' })));
       w.onmessage = e => {
+        alive = true;
         const d = e.data;
         if (d && d.id) { const fn = _sleepPend.get(d.id); if (fn) { _sleepPend.delete(d.id); fn(); } return; }
         tick();
       };
+      w.onerror = e => { if (e && e.preventDefault) e.preventDefault(); fallback('Worker bloqueado'); };
       _timerWorker = w;
+      setTimeout(() => { if (!alive) fallback('Worker sem resposta'); }, 3000);
       log('timer: worker');
-    } catch (e) { setInterval(tick, 1000); log('timer: setInterval (pode ser limitado em aba oculta)'); }
+    } catch (e) { fallback('Worker indisponível'); }
   }
 
   const rmtPlan = () => (rmtState.last && typeof PK_RMT !== 'undefined')
