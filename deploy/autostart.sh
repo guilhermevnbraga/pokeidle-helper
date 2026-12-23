@@ -123,13 +123,16 @@ PY
         --disable-gpu \
         --disable-gpu-rasterization \
         --mute-audio \
+        --disable-background-timer-throttling \
+        --disable-renderer-backgrounding \
+        --disable-backgrounding-occluded-windows \
         --disable-smooth-scrolling \
         --disable-background-networking \
         --disable-component-update \
         --disable-sync \
         --disable-pings \
         --media-router=0 \
-        --disable-features=site-per-process,Translate,MediaRouter \
+        --disable-features=site-per-process,Translate,MediaRouter,IntensiveWakeUpThrottling \
         --js-flags="--max-old-space-size=${HEAP_MB}" \
         --start-maximized \
         --profile-directory="$prof" \
@@ -151,13 +154,16 @@ PY
         --disable-gpu \
         --disable-gpu-rasterization \
         --mute-audio \
+        --disable-background-timer-throttling \
+        --disable-renderer-backgrounding \
+        --disable-backgrounding-occluded-windows \
         --disable-smooth-scrolling \
         --disable-background-networking \
         --disable-component-update \
         --disable-sync \
         --disable-pings \
         --media-router=0 \
-        --disable-features=site-per-process,Translate,MediaRouter \
+        --disable-features=site-per-process,Translate,MediaRouter,IntensiveWakeUpThrottling \
         --js-flags="--max-old-space-size=${HEAP_MB}" \
         --start-maximized \
         --profile-directory="$prof" \
