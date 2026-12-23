@@ -15,6 +15,7 @@
     minRatio: 0.5,           // descarta hunts em que (ataque amplificado / dano recebido amplificado) < 0.5
     captureRe: /captur(ou|ad[oa]|a!|ed)|caught|gotcha/i,
     dry: false,
+    vote: true,             // lembrete de voto no IdleHub (o voto em si é sempre manual)
   };
   // configurações editáveis no painel (salvas no navegador); potType 'auto' = repõe as poções em uso
   CFG.potType = 'auto';
@@ -22,7 +23,7 @@
   CFG.huntFocus = 'balanced'; // balanced | xp | lucro | shiny
   CFG.rmtDir = 'both'; // both | gold-to-gem | gem-to-gold | trading
   CFG.lite = !!globalThis.__pkServer; // modo servidor: desativa animações CSS/transições/sombras que forçam repintura a 60 Hz
-  const CFG_KEY = 'pkbot-cfg', EDITABLE = ['ball', 'ballMin', 'ballBuy', 'potType', 'potMin', 'potBuy', 'fps', 'huntFocus', 'rmtDir', 'lite'];
+  const CFG_KEY = 'pkbot-cfg', EDITABLE = ['ball', 'ballMin', 'ballBuy', 'potType', 'potMin', 'potBuy', 'fps', 'huntFocus', 'rmtDir', 'lite', 'vote'];
   const applyFps = () => document.dispatchEvent(new CustomEvent('pk-fps', { detail: +CFG.fps || 0 }));
   const LITE_CSS = '*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body *:not(#pkbot-panel):not(#pkbot-panel *){box-shadow:none!important;text-shadow:none!important}';
   const applyLite = () => {
@@ -298,6 +299,11 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     const liteChk = document.createElement('input'); liteChk.type = 'checkbox'; liteChk.checked = !!CFG.lite; liteChk.id = 'pkbot-lite';
     liteChk.onchange = () => { CFG.lite = liteChk.checked; saveCfg(); applyLite(); log('Modo servidor (sem animações)', CFG.lite ? 'ON' : 'OFF'); };
     liteLbl.append(liteChk, el('span', null, 'Modo servidor (sem animações)')); modesCard.append(liteLbl);
+    const voteLbl = el('label', 'pkb-row');
+    voteLbl.title = 'A cada 30 min abre e fecha o modal de voto para atualizar o selo do jogo e avisa quando dá para votar. O voto é manual.';
+    const voteChk = document.createElement('input'); voteChk.type = 'checkbox'; voteChk.checked = !!CFG.vote; voteChk.id = 'pkbot-vote';
+    voteChk.onchange = () => { CFG.vote = voteChk.checked; saveCfg(); log('Lembrete de voto', CFG.vote ? 'ON' : 'OFF'); ui.refresh(); };
+    voteLbl.append(voteChk, el('span', null, 'Lembrete de voto (IdleHub)')); modesCard.append(voteLbl);
     panes.auto.append(modesCard);
 
     // compras: tipo, mínimo para repor e quantidade por refill (bolas e poções)
@@ -406,7 +412,10 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     sellCard.append(bar(secHead('Analisador de Venda', 'Gold × Gema'), sellLoadBtnEl, sellScanBtnEl), sellCtrl, sellOutEl);
     panes.sell.append(sellCard);
 
-    p.append(head, strip, tabsEl, body);
+    const voteBar = bar(el('span', 'pkb-grow', 'Voto no IdleHub liberado'),
+      btn('pkbot-vote-open', 'Votar', 'Abre o modal de voto do jogo; o voto no IdleHub é feito por você', 'go', () => openVote()));
+    voteBar.id = 'pkbot-vote-bar'; voteBar.style.padding = '4px 10px'; voteBar.style.display = 'none';
+    p.append(head, voteBar, strip, tabsEl, body);
     renderHunt();
     renderBall();
     renderRmt();
@@ -434,6 +443,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
       chipScreen.textContent = 'tela: ' + scr; chipScreen.classList.toggle('pkb-ok', scr === 'normal');
       chipHidden.style.display = document.hidden ? '' : 'none';
       chipDry.style.display = CFG.dry ? '' : 'none';
+      voteBar.style.display = CFG.vote && voteAvailable() ? '' : 'none';
       tabBtns.hunt.classList.toggle('pkb-live', !!st.hunt);
       tabBtns.auto.classList.toggle('pkb-live', !!(st.capture || st.potions || st.eterna));
     };
@@ -621,6 +631,32 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
       busy = false; for (const n of needs) await buy(...n); busy = true;
     } catch (e) { log('erro no ULTRA:', e.message); }
     finally { try { if (saiu) await reenterUltra(); } finally { busy = false; } }
+  }
+
+  // ---------- lembrete de voto (IdleHub) ----------
+  // O jogo só atualiza o selo `tem-voto` no login e ao abrir o modal; numa sessão 24/7 ele envelhece.
+  const voteAvailable = () => !!$('#btn-votar.tem-voto');
+  let lastVoteCheck = PK_VOTE.initialLastCheck(Date.now());
+  async function voteTick() {
+    const open = $('#btn-votar');
+    if (!open || !PK_VOTE.shouldCheck({ enabled: CFG.vote, available: voteAvailable(), busy, modalOpen: !!modalVisible(), now: Date.now(), lastCheck: lastVoteCheck })) return;
+    lastVoteCheck = Date.now(); busy = true; let saiu = false;
+    try {
+      saiu = await leaveUltra();
+      open.click();
+      const state = await waitForSelector('#vt-corpo .vt-par', () => document, 8000);
+      await sleep(400);
+      log('voto:', !state ? 'modal não carregou' : voteAvailable() ? 'DISPONÍVEL (vote pelo botão do painel)' : ($('#vt-corpo .vt-estado')?.textContent || 'indisponível').trim());
+    } catch (e) { log('erro no voto:', e.message); }
+    finally {
+      try { if ($('#vt-corpo')) await closeModal(); if (saiu) await reenterUltra(); } finally { busy = false; }
+      ui.refresh();
+    }
+  }
+  // clique do usuário no painel: só abre o modal do jogo (link e nick ficam lá)
+  async function openVote() {
+    const open = $('#btn-votar'); if (!open || busy) return;
+    await leaveUltra(); open.click();
   }
 
   // ---------- 1/3: captura ----------
@@ -3491,6 +3527,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
       if (st.potions && !busy && now - lastSupply >= 5000) { lastSupply = now; energyNow() === 'ultra' ? ultraSupplyTick() : checkSupplies(); }
       if ((st.capture || st.eterna) && energyNow() !== 'normal' && !warnedCapture) { warnedCapture = true; log('aviso: captura não funciona em Economia/ULTRA (a lista de corpos não atualiza)'); }
       if (energyNow() === 'normal') warnedCapture = false;
+      await voteTick();
       await huntTick();
     } catch (e) { log('erro:', e.message); }
   }
@@ -3562,7 +3599,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     if (globalThis.__pkServer) {
       const syncTitle = () => {
         const nick = ($('#tr-nome, #tr-name, .tr-nome')?.textContent || '').trim();
-        if (nick) { const want = nick + ' · Pokeidle'; if (document.title !== want) document.title = want; }
+        if (nick) { const want = PK_VOTE.windowTitle(nick, voteAvailable()); if (document.title !== want) document.title = want; }
       };
       setTimeout(syncTitle, 3000);
       setInterval(syncTitle, 15000);

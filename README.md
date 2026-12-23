@@ -67,6 +67,12 @@ Depois de editar o código, clique em **Recarregar** na extensão e recarregue a
   - **`Analisar`:** lê o book de ofertas livres e vendas comprovadas recentes em **Coins (Gold)** e em **Gemas** para o item ou Pokémon escolhido (para Pokémons treinados `Nv ≥ 200`, filtra automaticamente por nível compatível para não misturar com Nv 100; respeita a regra de **Shiny somente em Gemas** e não mistura P5 com P1–P4).
   - **Qual vale mais a pena vender (`sell.js`):** aplica as comissões oficiais do jogo (`15%` para itens e Coins; faixas progressivas `13% / 10% / 7,5%` para Pokémon em Gemas), converte os valores líquidos usando o câmbio real `Coins/Gema` do **Radar RMT** e destaca qual moeda entrega mais valor real (`+X%`), exibindo ambos os valores líquidos, equivalentes e referências de mercado.
 
+## Lembrete de voto (IdleHub)
+
+Marcado por padrão na aba `Auto`. A cada 30 min (a primeira vez 90 s após abrir o jogo) a extensão abre e fecha o modal de voto do jogo para atualizar o selo. Com o voto liberado, o painel mostra a faixa **Voto no IdleHub liberado** com o botão `Votar` e, no modo servidor, o título da janela ganha `[VOTO]`.
+
+O voto em si é manual: o IdleHub exige login Google/Discord e desafio anti-robô, e os termos dele proíbem voto automatizado. Dá para votar de qualquer aparelho em [idlehub.io/jogo/pokeidle-io](https://idlehub.io/jogo/pokeidle-io), informando o nick do personagem.
+
 ## Painel
 
 O painel tem um único tema visual e um cabeçalho de status: uma bolinha de estado, os modos ativos (ex.: `modos 2 · 3 · 4`) e chips para o modo de tela do jogo, aba oculta e dry-run.
@@ -201,6 +207,7 @@ Os [Termos do Pokeidle](https://pokeidle.io/terms) (seção 5, "Automação") pe
 - `sell.js`: lógica pura do Analisador de Venda (Gold vs Gema, preço máximo viável).
 - `stones.js`: lógica pura da Venda de Pedras.
 - `timing.js`: lógica pura do veredito de timing do Radar RMT.
+- `vote.js`: lógica pura do lembrete de voto.
 - `server-flag.js`: sinalização do modo servidor (deploy).
 - `content.js`: interface do painel e interação com o DOM.
 - `background.js`: service worker (alarme de 30 s e `autoDiscardable: false`).
