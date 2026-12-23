@@ -3598,7 +3598,7 @@ position:fixed;z-index:2147483647;display:flex;flex-direction:column;box-sizing:
     buildPanel(); applyFps(); applyLite(); watch(); startTimer(); log('PokeIdle Helper pronto', CFG.dry ? '(DRY-RUN)' : '');
     if (globalThis.__pkServer) {
       const syncTitle = () => {
-        const nick = ($('#tr-nome, #tr-name, .tr-nome')?.textContent || '').trim();
+        const nick = ($('#tr-nick')?.textContent || '').replace('—', '').trim();
         if (nick) { const want = PK_VOTE.windowTitle(nick, voteAvailable()); if (document.title !== want) document.title = want; }
       };
       setTimeout(syncTitle, 3000);
