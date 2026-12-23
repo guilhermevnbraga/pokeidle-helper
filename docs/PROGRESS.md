@@ -32,6 +32,7 @@ Regra: UMA linha por item (≤ 190 chars). Compacte com `compact-progress.mjs` d
 - [x] Deploy Docker multi-conta (CT 104, 4 perfis): UI nova carregou após reiniciar o container; minimizado ~3 min, XP +2,1… · NÃO validado: fluidez ao digitar, contas 2-4, capturas por horas
 - [x] Fix 1.0.1: CSP do jogo `worker-src 'self'` bloqueava Worker blob (sleep/tick travavam, `busy` preso); fallback p/ setInterval. · NÃO validado: CT 104, hunt/captura/RMT reais
 - [ ] OOM no servidor: MEM_LIMIT=5000m + cron restart 05:00 BRT no CT 104 · NÃO validado: abas vivas na manhã seguinte; falta doc no README
+- [x] Lembrete de voto 1.1.0 + flags anti-throttling no CT 104: checagem automática e botão Votar ao vivo, 4 contas. · NÃO validado: selo sumir após voto real
 
 ## Estudo do jogo (`pokeidle.io/app`)
 - [x] Estudo de caso RMT (5.000 tx Itens + 900 tx Pokémon + books): trio de Fragmentos (~5,3–5,7M/G, ~5,6B p/ 1.000G), Stones = transfer P2P, high-end Pokémon só em Gemas (`GAME_STUDY.md`).
