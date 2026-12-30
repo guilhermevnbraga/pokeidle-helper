@@ -1,0 +1,15 @@
+[Unit]
+Description=Vigia do PokeIdle (recarga preventiva e recuperação de aba morta via DevTools)
+After=docker.service
+Requires=docker.service
+
+[Service]
+ExecStartPre=/bin/sh -c 'for i in $(seq 1 60); do docker exec pokeidle-chromium test -f /watchdog/watch.py && exit 0; sleep 5; done; exit 1'
+ExecStartPre=-/usr/bin/docker exec pokeidle-chromium pkill -f /watchdog/watch.py
+ExecStart=/usr/bin/docker exec -w /watchdog pokeidle-chromium /lsiopy/bin/python3 -u /watchdog/watch.py
+ExecStopPost=-/usr/bin/docker exec pokeidle-chromium pkill -f /watchdog/watch.py
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target
