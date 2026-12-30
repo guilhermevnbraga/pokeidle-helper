@@ -29,9 +29,12 @@ try {
   problems.acesso = `Não consegui ler o status do vigia no CT104: ${String(e.message).split("\n")[0].slice(0, 120)}`;
 }
 
+// Publica direto no chat (sem LLM): rotina desligada de um passo "message", disparada na hora (POST /v1/routines + /run).
 async function say(text) {
-  await solasJson("/v1/intents", { method: "POST", body: {
-    source: { device: "server", channel: "text" }, input: { text }, hints: { urgency: "background" }, async: true } });
+  await solasJson("/v1/routines", { method: "POST", body: { id: "pokeidle-alert", name: "Alerta PokeIdle", time: "00:00", days: [],
+    date: "2099-01-01", enabled: false, steps: [{ type: "message", text: text.slice(0, 500) }] } });
+  await solasJson("/v1/routines/run", { method: "POST", body: { id: "pokeidle-alert" } });
+  await new Promise((r) => setTimeout(r, 1500));
 }
 
 const keys = Object.keys(problems);
@@ -40,11 +43,11 @@ const recovered = Object.keys(st.sent).filter((k) => !problems[k]);
 if (process.argv.includes("--dry")) { console.log(JSON.stringify({ problems, fresh, recovered })); process.exit(0); }
 if (TEST) { fresh.length = 0; fresh.push("teste"); problems.teste = "TESTE do monitor (ignore)."; }
 if (fresh.length) {
-  await say(`[Alerta automático do monitor PokeIdle — repasse ao usuário em 2 linhas, sem ferramentas] ${fresh.map((k) => problems[k]).join(" ")} O vigia já tenta recarregar sozinho; se persistir, o usuário precisa olhar o CT104.`);
+  await say(`⚠️ PokeIdle: ${fresh.map((k) => problems[k]).join(" ")} O vigia já tenta recarregar sozinho; se persistir, olhe o CT104.`);
   if (!TEST) for (const k of fresh) st.sent[k] = now;
 }
 if (recovered.length && !fresh.length && !TEST) {
-  await say(`[Aviso automático do monitor PokeIdle — repasse ao usuário em 1 linha, sem ferramentas] Voltou ao normal: ${recovered.join(", ")}.`);
+  await say(`✅ PokeIdle: voltou ao normal (${recovered.join(", ")}).`);
 }
 if (!TEST) {
   for (const k of recovered) delete st.sent[k];
