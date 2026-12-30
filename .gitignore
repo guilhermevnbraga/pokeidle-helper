@@ -1,2 +1,4 @@
 deploy/.env
 deploy/profile/
+__pycache__/
+*.pyc
