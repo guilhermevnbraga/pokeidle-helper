@@ -6,14 +6,15 @@ import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { solasJson } from "/home/dev/projects/solas/scripts/solas-http.mjs";
 
-const STATE = "/home/dev/.solas/pokeidle-monitor/state.json";
+const STATE = process.env.MONITOR_STATE ?? "/home/dev/.solas/pokeidle-monitor/state.json";
+const TEST = process.argv.includes("--test");
 const DOWN_MIN = 10, REPEAT_H = 3;
 const now = Date.now() / 1000;
 const st = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : { sent: {} };
 
 const problems = {};
 try {
-  const raw = execFileSync("ssh", ["-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "proxmox",
+  const raw = process.env.MONITOR_STATUS_FILE ? readFileSync(process.env.MONITOR_STATUS_FILE, "utf8") : execFileSync("ssh", ["-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "proxmox",
     "pct exec 104 -- cat /opt/pokeidle/deploy/watchdog/status.json"], { encoding: "utf8", timeout: 60000 });
   const s = JSON.parse(raw);
   if (now - s.ts > 300) problems.vigia = `O vigia do PokeIdle parou de atualizar há ${Math.round((now - s.ts) / 60)} min (container ou serviço fora do ar).`;
@@ -37,14 +38,16 @@ const keys = Object.keys(problems);
 const fresh = keys.filter((k) => !st.sent[k] || now - st.sent[k] > REPEAT_H * 3600);
 const recovered = Object.keys(st.sent).filter((k) => !problems[k]);
 if (process.argv.includes("--dry")) { console.log(JSON.stringify({ problems, fresh, recovered })); process.exit(0); }
-if (process.argv.includes("--test")) { fresh.length = 0; fresh.push("teste"); problems.teste = "TESTE do monitor (ignore)."; }
+if (TEST) { fresh.length = 0; fresh.push("teste"); problems.teste = "TESTE do monitor (ignore)."; }
 if (fresh.length) {
   await say(`[Alerta automático do monitor PokeIdle — repasse ao usuário em 2 linhas, sem ferramentas] ${fresh.map((k) => problems[k]).join(" ")} O vigia já tenta recarregar sozinho; se persistir, o usuário precisa olhar o CT104.`);
-  for (const k of fresh) st.sent[k] = now;
+  if (!TEST) for (const k of fresh) st.sent[k] = now;
 }
-if (recovered.length && !fresh.length) {
+if (recovered.length && !fresh.length && !TEST) {
   await say(`[Aviso automático do monitor PokeIdle — repasse ao usuário em 1 linha, sem ferramentas] Voltou ao normal: ${recovered.join(", ")}.`);
 }
-for (const k of recovered) delete st.sent[k];
-writeFileSync(STATE, JSON.stringify(st));
+if (!TEST) {
+  for (const k of recovered) delete st.sent[k];
+  writeFileSync(STATE, JSON.stringify(st));
+}
 console.log(new Date().toISOString(), keys.length ? "problemas: " + keys.join(",") : "ok");
