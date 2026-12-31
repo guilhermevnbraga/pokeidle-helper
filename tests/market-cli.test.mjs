@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { run } from '../market/cli.mjs';
+import { run } from '../market/run.mjs';
 import { exportPriceTableCsv, syntheticTrades } from './fixtures/exporter.mjs';
 
 function setup() {
@@ -57,4 +57,33 @@ test('erros claros: sem histórico, CSV inválido, comando e opção inválidos'
   assert.throws(() => exec(['radar', '--window', '-3', '--store', store]), /inválido|vazio/);
   assert.throws(() => exec(['alerts', '--file', bad, '--only-new']), /Data\/Date\/Fecha/);
   assert.equal(exec([]).code, 0);
+});
+
+import { execFileSync, spawnSync } from 'node:child_process';
+import { symlinkSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const CLI = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'market', 'cli.mjs');
+
+test('entrada real: --help imprime e erros saem com código 1', () => {
+  const help = execFileSync(process.execPath, [CLI, '--help'], { encoding: 'utf8' });
+  assert.match(help, /PokeIdle Market Analyzer 2\.0/);
+  const bad = spawnSync(process.execPath, [CLI, 'xyz'], { encoding: 'utf8' });
+  assert.equal(bad.status, 1);
+  assert.match(bad.stderr, /comando desconhecido/);
+});
+
+test('entrada real via symlink (como o bin do npm)', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'pkm-link-'));
+  const link = join(dir, 'pokeidle-market');
+  symlinkSync(CLI, link);
+  assert.match(execFileSync(process.execPath, [link, '--help'], { encoding: 'utf8' }), /Uso: node market\/cli\.mjs/);
+});
+
+test('entrada real: import + radar de ponta a ponta no processo', () => {
+  const { f1, store } = setup();
+  const out = execFileSync(process.execPath, [CLI, 'import', f1, '--store', store], { encoding: 'utf8' });
+  assert.match(out, /Histórico: \d+ negócios/);
+  assert.match(execFileSync(process.execPath, [CLI, 'radar', '--store', store], { encoding: 'utf8' }), /Radar RMT offline/);
 });

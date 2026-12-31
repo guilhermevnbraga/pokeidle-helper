@@ -12,7 +12,7 @@
 - Documentação para o usuário final e deploy Proxmox/Docker: `README.md`.
 
 ## Arquitetura da v2.0 (`market/`)
-- `csv.mjs` parser do CSV (formato do exportador público do jogo), `items.mjs`, `fees.mjs`, `stats.mjs`, `radar.mjs` (taxa realizada, rotas, arbitragem), `timing.mjs` (momento bom/esperar), `alerts.mjs`, `history.mjs` (JSON local sem duplicar exports sobrepostos), `report.mjs`, `cli.mjs`.
+- `csv.mjs` parser do CSV (formato do exportador público do jogo), `items.mjs`, `fees.mjs`, `stats.mjs`, `radar.mjs` (taxa realizada, rotas, arbitragem), `timing.mjs` (momento bom/esperar), `alerts.mjs`, `history.mjs` (JSON local sem duplicar exports sobrepostos), `report.mjs`, `run.mjs` (comandos), `cli.mjs` (entrada).
 - Testes em `tests/market-*.test.mjs`; CSVs de teste gerados por `tests/fixtures/exporter.mjs` (cópia fiel do exportador). Se o exportador do jogo mudar, atualize o fixture e o parser juntos.
 - Só aceite um CSV real do usuário como fonte de verdade para ajustar colunas.
 
