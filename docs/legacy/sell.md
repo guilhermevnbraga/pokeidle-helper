@@ -203,7 +203,7 @@ default de `now` e `toLocaleString('pt-BR')` nas mensagens.
 
 ## 6. Referências arquivo:linha
 
-- Constantes: `sell.js:5-16`, `sell.js:535-539`
+- Constantes: `sell.js:4-16`, `sell.js:535-539`
 - `norm`/parsers numéricos: `sell.js:17-61`; `median`: `sell.js:63`
 - `netGold`: `sell.js:71`; `gemFeeTotal`: `sell.js:81`; `netGems`: `sell.js:98`
 - `pokemonEligibility`: `sell.js:113`

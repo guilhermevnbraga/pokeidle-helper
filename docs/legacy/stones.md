@@ -143,8 +143,8 @@ Todo o módulo é lógica pura: recebe `offers`, `recentSales`, `avg7d`, `vol7d`
 - Constantes e `KNOWN_STONES`: `stones.js:4-27`
 - `norm`: `stones.js:29`; `parseIntClean`: `stones.js:32`
 - `isStoneItem`: `stones.js:42`
-- `parseAvg7d`: `stones.js:61`
-- `parseHistoryRow`: `stones.js:78`
+- `parseAvg7d`: `stones.js:59`
+- `parseHistoryRow`: `stones.js:73`
 - `median`: `stones.js:93`
 - `summarizeProvenSales`: `stones.js:101`
 - `analyzeFreeBook`: `stones.js:144`
