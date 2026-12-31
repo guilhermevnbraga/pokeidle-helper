@@ -1,0 +1,601 @@
+﻿Data;Tipo;Item;Quantidade;Moeda;Valor total;Valor unitário;Vendedor;Comprador
+2026-11-26 04:34;Item;Boss Token;10;Coins;41048410;4104841;vend1;comp1
+2026-11-26 04:35;Item;Boss Token;10;Gemas;230;23;vendG1;compG1
+2026-11-26 07:43;Item;Fragmento de Bicicleta;2;Coins;292731294;146365647;vend3;comp3
+2026-11-26 07:44;Item;Fragmento de Bicicleta;2;Gemas;1780;890;vendG3;compG3
+2026-11-26 09:23;Item;Boss Token;10;Coins;41491170;4149117;vend0;comp0
+2026-11-26 09:24;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-11-26 11:56;Item;Fragmento de Bicicleta;2;Coins;294187574;147093787;vend2;comp2
+2026-11-26 11:57;Item;Fragmento de Bicicleta;2;Gemas;1750;875;vendG2;compG2
+2026-11-26 12:34;Item;Fragmento de Bicicleta;1;Coins;149594792;149594792;vend1;comp1
+2026-11-26 12:35;Item;Fragmento de Bicicleta;1;Gemas;881;881;vendG1;compG1
+2026-11-26 17:08;Item;Fragmento de Chave;2;Coins;314786054;157393027;vend0;comp0
+2026-11-26 17:09;Item;Fragmento de Chave;2;Gemas;1994;997;vendG0;compG0
+2026-11-26 18:02;Item;Fragmento de Chave;2;Coins;312084268;156042134;vend1;comp1
+2026-11-26 18:03;Item;Fragmento de Chave;2;Gemas;1866;933;vendG1;compG1
+2026-11-26 19:30;Item;Boss Token;10;Coins;39542340;3954234;vend2;comp2
+2026-11-26 19:31;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-11-26 19:54;Item;Fragmento de Chave;1;Coins;160613138;160613138;vend2;comp2
+2026-11-26 19:55;Item;Fragmento de Chave;1;Gemas;980;980;vendG2;compG2
+2026-11-26 21:30;Item;Fragmento de Chave;2;Coins;321374996;160687498;vend3;comp3
+2026-11-26 21:31;Item;Fragmento de Chave;2;Gemas;1938;969;vendG3;compG3
+2026-11-26 22:35;Item;Boss Token;10;Coins;38681940;3868194;vend3;comp3
+2026-11-26 22:36;Item;Boss Token;10;Gemas;250;25;vendG3;compG3
+2026-11-26 22:45;Item;Fragmento de Bicicleta;1;Coins;155722892;155722892;vend0;comp0
+2026-11-26 22:46;Item;Fragmento de Bicicleta;1;Gemas;914;914;vendG0;compG0
+2026-11-27 06:32;Item;Boss Token;10;Coins;39775980;3977598;vend3;comp3
+2026-11-27 06:33;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-11-27 06:37;Item;Boss Token;10;Coins;38418240;3841824;vend0;comp0
+2026-11-27 06:38;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-11-27 07:53;Item;Boss Token;10;Coins;41526190;4152619;vend2;comp2
+2026-11-27 07:54;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-11-27 08:56;Item;Fragmento de Bicicleta;2;Coins;295935550;147967775;vend1;comp1
+2026-11-27 08:57;Item;Fragmento de Bicicleta;2;Gemas;1780;890;vendG1;compG1
+2026-11-27 09:18;Item;Fragmento de Chave;2;Coins;321225540;160612770;vend0;comp0
+2026-11-27 09:19;Item;Fragmento de Chave;2;Gemas;1970;985;vendG0;compG0
+2026-11-27 09:53;Item;Fragmento de Chave;2;Coins;310196260;155098130;vend1;comp1
+2026-11-27 09:54;Item;Fragmento de Chave;2;Gemas;1924;962;vendG1;compG1
+2026-11-27 10:01;Item;Fragmento de Chave;2;Coins;331788758;165894379;vend2;comp2
+2026-11-27 10:02;Item;Fragmento de Chave;2;Gemas;1972;986;vendG2;compG2
+2026-11-27 11:06;Item;Fragmento de Chave;2;Coins;331968162;165984081;vend3;comp3
+2026-11-27 11:07;Item;Fragmento de Chave;2;Gemas;1928;964;vendG3;compG3
+2026-11-27 15:37;Item;Fragmento de Bicicleta;1;Coins;149623952;149623952;vend0;comp0
+2026-11-27 15:38;Item;Fragmento de Bicicleta;1;Gemas;932;932;vendG0;compG0
+2026-11-27 16:26;Item;Boss Token;10;Coins;40717670;4071767;vend1;comp1
+2026-11-27 16:27;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-11-27 19:11;Item;Fragmento de Bicicleta;2;Coins;296082502;148041251;vend3;comp3
+2026-11-27 19:12;Item;Fragmento de Bicicleta;2;Gemas;1734;867;vendG3;compG3
+2026-11-27 20:13;Item;Fragmento de Bicicleta;1;Coins;154956418;154956418;vend2;comp2
+2026-11-27 20:14;Item;Fragmento de Bicicleta;1;Gemas;887;887;vendG2;compG2
+2026-11-28 05:46;Item;Fragmento de Chave;2;Coins;324056454;162028227;vend3;comp3
+2026-11-28 05:47;Item;Fragmento de Chave;2;Gemas;1996;998;vendG3;compG3
+2026-11-28 07:05;Item;Boss Token;10;Coins;41132540;4113254;vend2;comp2
+2026-11-28 07:06;Item;Boss Token;10;Gemas;230;23;vendG2;compG2
+2026-11-28 08:13;Item;Fragmento de Bicicleta;2;Coins;295497212;147748606;vend0;comp0
+2026-11-28 08:14;Item;Fragmento de Bicicleta;2;Gemas;1762;881;vendG0;compG0
+2026-11-28 08:39;Item;Fragmento de Bicicleta;2;Coins;294671938;147335969;vend3;comp3
+2026-11-28 08:40;Item;Fragmento de Bicicleta;2;Gemas;1870;935;vendG3;compG3
+2026-11-28 10:00;Item;Fragmento de Chave;2;Coins;323184612;161592306;vend0;comp0
+2026-11-28 10:01;Item;Fragmento de Chave;2;Gemas;1970;985;vendG0;compG0
+2026-11-28 10:23;Item;Fragmento de Bicicleta;1;Coins;151426753;151426753;vend2;comp2
+2026-11-28 10:24;Item;Fragmento de Bicicleta;1;Gemas;907;907;vendG2;compG2
+2026-11-28 10:48;Item;Boss Token;10;Coins;40756660;4075666;vend0;comp0
+2026-11-28 10:49;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-11-28 11:54;Item;Boss Token;10;Coins;39928660;3992866;vend3;comp3
+2026-11-28 11:55;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-11-28 13:12;Item;Boss Token;10;Coins;39135270;3913527;vend1;comp1
+2026-11-28 13:13;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-11-28 19:46;Item;Fragmento de Chave;1;Coins;156296564;156296564;vend2;comp2
+2026-11-28 19:47;Item;Fragmento de Chave;1;Gemas;984;984;vendG2;compG2
+2026-11-28 20:13;Item;Fragmento de Chave;2;Coins;320177450;160088725;vend1;comp1
+2026-11-28 20:14;Item;Fragmento de Chave;2;Gemas;1930;965;vendG1;compG1
+2026-11-28 22:48;Item;Fragmento de Bicicleta;1;Coins;155320763;155320763;vend1;comp1
+2026-11-28 22:49;Item;Fragmento de Bicicleta;1;Gemas;924;924;vendG1;compG1
+2026-11-29 03:30;Item;Boss Token;10;Coins;40164100;4016410;vend3;comp3
+2026-11-29 03:31;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-11-29 04:35;Item;Boss Token;10;Coins;39204260;3920426;vend1;comp1
+2026-11-29 04:36;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-11-29 06:59;Item;Fragmento de Chave;2;Coins;327637032;163818516;vend1;comp1
+2026-11-29 07:00;Item;Fragmento de Chave;2;Gemas;1906;953;vendG1;compG1
+2026-11-29 07:30;Item;Boss Token;10;Coins;39775460;3977546;vend0;comp0
+2026-11-29 07:31;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-11-29 11:44;Item;Fragmento de Chave;1;Coins;160348913;160348913;vend2;comp2
+2026-11-29 11:45;Item;Fragmento de Chave;1;Gemas;981;981;vendG2;compG2
+2026-11-29 13:27;Item;Boss Token;10;Coins;41056980;4105698;vend2;comp2
+2026-11-29 13:28;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-11-29 15:38;Item;Fragmento de Chave;1;Coins;163731532;163731532;vend0;comp0
+2026-11-29 15:39;Item;Fragmento de Chave;1;Gemas;976;976;vendG0;compG0
+2026-11-29 19:23;Item;Fragmento de Bicicleta;1;Coins;149267569;149267569;vend0;comp0
+2026-11-29 19:24;Item;Fragmento de Bicicleta;1;Gemas;898;898;vendG0;compG0
+2026-11-29 19:30;Item;Fragmento de Bicicleta;1;Coins;149987947;149987947;vend3;comp3
+2026-11-29 19:31;Item;Fragmento de Bicicleta;1;Gemas;917;917;vendG3;compG3
+2026-11-29 19:34;Item;Fragmento de Bicicleta;1;Coins;146077833;146077833;vend1;comp1
+2026-11-29 19:35;Item;Fragmento de Bicicleta;1;Gemas;866;866;vendG1;compG1
+2026-11-29 20:51;Item;Fragmento de Bicicleta;2;Coins;311587578;155793789;vend2;comp2
+2026-11-29 20:52;Item;Fragmento de Bicicleta;2;Gemas;1736;868;vendG2;compG2
+2026-11-29 21:23;Item;Fragmento de Chave;1;Coins;164183587;164183587;vend3;comp3
+2026-11-29 21:24;Item;Fragmento de Chave;1;Gemas;985;985;vendG3;compG3
+2026-11-30 04:28;Item;Fragmento de Chave;2;Coins;328416810;164208405;vend3;comp3
+2026-11-30 04:29;Item;Fragmento de Chave;2;Gemas;1992;996;vendG3;compG3
+2026-11-30 07:47;Item;Boss Token;10;Coins;40395930;4039593;vend2;comp2
+2026-11-30 07:48;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-11-30 09:51;Item;Fragmento de Bicicleta;1;Coins;152319623;152319623;vend3;comp3
+2026-11-30 09:52;Item;Fragmento de Bicicleta;1;Gemas;892;892;vendG3;compG3
+2026-11-30 10:34;Item;Boss Token;10;Coins;40301410;4030141;vend3;comp3
+2026-11-30 10:35;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-11-30 10:48;Item;Fragmento de Chave;2;Coins;317025746;158512873;vend0;comp0
+2026-11-30 10:49;Item;Fragmento de Chave;2;Gemas;1888;944;vendG0;compG0
+2026-11-30 11:33;Item;Fragmento de Bicicleta;2;Coins;308184116;154092058;vend1;comp1
+2026-11-30 11:34;Item;Fragmento de Bicicleta;2;Gemas;1800;900;vendG1;compG1
+2026-11-30 12:13;Item;Boss Token;10;Coins;39651500;3965150;vend1;comp1
+2026-11-30 12:14;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-11-30 14:15;Item;Fragmento de Bicicleta;2;Coins;310345578;155172789;vend2;comp2
+2026-11-30 14:16;Item;Fragmento de Bicicleta;2;Gemas;1808;904;vendG2;compG2
+2026-11-30 16:13;Item;Fragmento de Bicicleta;2;Coins;295038114;147519057;vend0;comp0
+2026-11-30 16:14;Item;Fragmento de Bicicleta;2;Gemas;1856;928;vendG0;compG0
+2026-11-30 16:39;Item;Fragmento de Chave;1;Coins;154462793;154462793;vend2;comp2
+2026-11-30 16:40;Item;Fragmento de Chave;1;Gemas;977;977;vendG2;compG2
+2026-11-30 18:28;Item;Boss Token;10;Coins;41532030;4153203;vend0;comp0
+2026-11-30 18:29;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-11-30 21:11;Item;Fragmento de Chave;2;Coins;325942484;162971242;vend1;comp1
+2026-11-30 21:12;Item;Fragmento de Chave;2;Gemas;1992;996;vendG1;compG1
+2026-12-01 03:56;Item;Fragmento de Bicicleta;1;Coins;145221038;145221038;vend2;comp2
+2026-12-01 03:57;Item;Fragmento de Bicicleta;1;Gemas;885;885;vendG2;compG2
+2026-12-01 04:28;Item;Fragmento de Chave;2;Coins;327572298;163786149;vend1;comp1
+2026-12-01 04:29;Item;Fragmento de Chave;2;Gemas;1894;947;vendG1;compG1
+2026-12-01 04:45;Item;Boss Token;10;Coins;39268070;3926807;vend0;comp0
+2026-12-01 04:46;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-01 04:48;Item;Fragmento de Chave;2;Coins;328775456;164387728;vend2;comp2
+2026-12-01 04:49;Item;Fragmento de Chave;2;Gemas;1844;922;vendG2;compG2
+2026-12-01 06:21;Item;Fragmento de Bicicleta;1;Coins;145677866;145677866;vend0;comp0
+2026-12-01 06:22;Item;Fragmento de Bicicleta;1;Gemas;916;916;vendG0;compG0
+2026-12-01 12:23;Item;Fragmento de Chave;2;Coins;314335514;157167757;vend0;comp0
+2026-12-01 12:24;Item;Fragmento de Chave;2;Gemas;1918;959;vendG0;compG0
+2026-12-01 12:31;Item;Fragmento de Bicicleta;1;Coins;154920690;154920690;vend3;comp3
+2026-12-01 12:32;Item;Fragmento de Bicicleta;1;Gemas;926;926;vendG3;compG3
+2026-12-01 13:43;Item;Fragmento de Bicicleta;2;Coins;301231246;150615623;vend1;comp1
+2026-12-01 13:44;Item;Fragmento de Bicicleta;2;Gemas;1856;928;vendG1;compG1
+2026-12-01 17:45;Item;Boss Token;10;Coins;40940520;4094052;vend1;comp1
+2026-12-01 17:46;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-01 19:39;Item;Fragmento de Chave;2;Coins;309876044;154938022;vend3;comp3
+2026-12-01 19:40;Item;Fragmento de Chave;2;Gemas;1856;928;vendG3;compG3
+2026-12-01 21:21;Item;Boss Token;10;Coins;38673440;3867344;vend3;comp3
+2026-12-01 21:22;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-01 21:51;Item;Boss Token;10;Coins;39829320;3982932;vend2;comp2
+2026-12-01 21:52;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-02 05:08;Item;Fragmento de Chave;1;Coins;164350059;164350059;vend0;comp0
+2026-12-02 05:09;Item;Fragmento de Chave;1;Gemas;971;971;vendG0;compG0
+2026-12-02 06:21;Item;Fragmento de Bicicleta;1;Coins;146184592;146184592;vend3;comp3
+2026-12-02 06:22;Item;Fragmento de Bicicleta;1;Gemas;916;916;vendG3;compG3
+2026-12-02 07:12;Item;Fragmento de Bicicleta;2;Coins;294526884;147263442;vend0;comp0
+2026-12-02 07:13;Item;Fragmento de Bicicleta;2;Gemas;1800;900;vendG0;compG0
+2026-12-02 08:10;Item;Boss Token;10;Coins;38945470;3894547;vend0;comp0
+2026-12-02 08:11;Item;Boss Token;10;Gemas;230;23;vendG0;compG0
+2026-12-02 09:07;Item;Fragmento de Chave;1;Coins;160229614;160229614;vend2;comp2
+2026-12-02 09:08;Item;Fragmento de Chave;1;Gemas;927;927;vendG2;compG2
+2026-12-02 12:40;Item;Fragmento de Chave;1;Coins;163573747;163573747;vend3;comp3
+2026-12-02 12:41;Item;Fragmento de Chave;1;Gemas;934;934;vendG3;compG3
+2026-12-02 13:19;Item;Boss Token;10;Coins;40242090;4024209;vend3;comp3
+2026-12-02 13:20;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-02 16:33;Item;Fragmento de Chave;1;Coins;154966233;154966233;vend1;comp1
+2026-12-02 16:34;Item;Fragmento de Chave;1;Gemas;998;998;vendG1;compG1
+2026-12-02 18:54;Item;Boss Token;10;Coins;41217250;4121725;vend1;comp1
+2026-12-02 18:55;Item;Boss Token;10;Gemas;230;23;vendG1;compG1
+2026-12-02 19:38;Item;Fragmento de Bicicleta;2;Coins;295276942;147638471;vend2;comp2
+2026-12-02 19:39;Item;Fragmento de Bicicleta;2;Gemas;1828;914;vendG2;compG2
+2026-12-02 20:52;Item;Fragmento de Bicicleta;1;Coins;149245810;149245810;vend1;comp1
+2026-12-02 20:53;Item;Fragmento de Bicicleta;1;Gemas;903;903;vendG1;compG1
+2026-12-02 22:19;Item;Boss Token;10;Coins;41408870;4140887;vend2;comp2
+2026-12-02 22:20;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-03 05:42;Item;Fragmento de Chave;2;Coins;325172688;162586344;vend1;comp1
+2026-12-03 05:43;Item;Fragmento de Chave;2;Gemas;1948;974;vendG1;compG1
+2026-12-03 06:31;Item;Fragmento de Chave;2;Coins;327003362;163501681;vend0;comp0
+2026-12-03 06:32;Item;Fragmento de Chave;2;Gemas;1952;976;vendG0;compG0
+2026-12-03 08:14;Item;Boss Token;10;Coins;40062410;4006241;vend1;comp1
+2026-12-03 08:15;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-03 08:34;Item;Fragmento de Bicicleta;2;Coins;289674020;144837010;vend1;comp1
+2026-12-03 08:35;Item;Fragmento de Bicicleta;2;Gemas;1810;905;vendG1;compG1
+2026-12-03 11:55;Item;Boss Token;10;Coins;40128720;4012872;vend3;comp3
+2026-12-03 11:56;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-03 14:28;Item;Boss Token;10;Coins;40675780;4067578;vend0;comp0
+2026-12-03 14:29;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-03 15:09;Item;Boss Token;10;Coins;41009710;4100971;vend2;comp2
+2026-12-03 15:10;Item;Boss Token;10;Gemas;230;23;vendG2;compG2
+2026-12-03 15:35;Item;Fragmento de Bicicleta;1;Coins;155045260;155045260;vend2;comp2
+2026-12-03 15:36;Item;Fragmento de Bicicleta;1;Gemas;884;884;vendG2;compG2
+2026-12-03 16:49;Item;Fragmento de Chave;1;Coins;162046451;162046451;vend2;comp2
+2026-12-03 16:50;Item;Fragmento de Chave;1;Gemas;947;947;vendG2;compG2
+2026-12-03 18:09;Item;Fragmento de Chave;1;Coins;161257128;161257128;vend3;comp3
+2026-12-03 18:10;Item;Fragmento de Chave;1;Gemas;973;973;vendG3;compG3
+2026-12-03 19:35;Item;Fragmento de Bicicleta;2;Coins;289787774;144893887;vend0;comp0
+2026-12-03 19:36;Item;Fragmento de Bicicleta;2;Gemas;1814;907;vendG0;compG0
+2026-12-03 19:53;Item;Fragmento de Bicicleta;1;Coins;148170934;148170934;vend3;comp3
+2026-12-03 19:54;Item;Fragmento de Bicicleta;1;Gemas;921;921;vendG3;compG3
+2026-12-04 03:00;Item;Fragmento de Chave;2;Coins;331385826;165692913;vend0;comp0
+2026-12-04 03:01;Item;Fragmento de Chave;2;Gemas;1868;934;vendG0;compG0
+2026-12-04 03:29;Item;Fragmento de Bicicleta;1;Coins;153151744;153151744;vend2;comp2
+2026-12-04 03:30;Item;Fragmento de Bicicleta;1;Gemas;896;896;vendG2;compG2
+2026-12-04 07:44;Item;Fragmento de Chave;1;Coins;153684001;153684001;vend2;comp2
+2026-12-04 07:45;Item;Fragmento de Chave;1;Gemas;959;959;vendG2;compG2
+2026-12-04 08:45;Item;Fragmento de Bicicleta;2;Coins;304686136;152343068;vend1;comp1
+2026-12-04 08:46;Item;Fragmento de Bicicleta;2;Gemas;1774;887;vendG1;compG1
+2026-12-04 09:33;Item;Boss Token;10;Coins;41020380;4102038;vend3;comp3
+2026-12-04 09:34;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-04 09:42;Item;Fragmento de Chave;1;Coins;160460509;160460509;vend3;comp3
+2026-12-04 09:43;Item;Fragmento de Chave;1;Gemas;994;994;vendG3;compG3
+2026-12-04 10:27;Item;Fragmento de Bicicleta;1;Coins;149025840;149025840;vend0;comp0
+2026-12-04 10:28;Item;Fragmento de Bicicleta;1;Gemas;932;932;vendG0;compG0
+2026-12-04 13:21;Item;Fragmento de Chave;1;Coins;154147360;154147360;vend1;comp1
+2026-12-04 13:22;Item;Fragmento de Chave;1;Gemas;975;975;vendG1;compG1
+2026-12-04 16:59;Item;Boss Token;10;Coins;38732650;3873265;vend1;comp1
+2026-12-04 17:00;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-04 17:07;Item;Boss Token;10;Coins;40163560;4016356;vend0;comp0
+2026-12-04 17:08;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-04 18:30;Item;Fragmento de Bicicleta;1;Coins;146705260;146705260;vend3;comp3
+2026-12-04 18:31;Item;Fragmento de Bicicleta;1;Gemas;926;926;vendG3;compG3
+2026-12-04 20:37;Item;Boss Token;10;Coins;40149770;4014977;vend2;comp2
+2026-12-04 20:38;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-05 03:06;Item;Fragmento de Chave;1;Coins;165196043;165196043;vend0;comp0
+2026-12-05 03:07;Item;Fragmento de Chave;1;Gemas;924;924;vendG0;compG0
+2026-12-05 03:34;Item;Boss Token;10;Coins;40348690;4034869;vend3;comp3
+2026-12-05 03:35;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-05 07:43;Item;Fragmento de Bicicleta;2;Coins;309036408;154518204;vend2;comp2
+2026-12-05 07:44;Item;Fragmento de Bicicleta;2;Gemas;1852;926;vendG2;compG2
+2026-12-05 08:03;Item;Fragmento de Chave;2;Coins;328315464;164157732;vend1;comp1
+2026-12-05 08:04;Item;Fragmento de Chave;2;Gemas;1884;942;vendG1;compG1
+2026-12-05 08:20;Item;Boss Token;10;Coins;38401680;3840168;vend1;comp1
+2026-12-05 08:21;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-05 09:30;Item;Fragmento de Bicicleta;2;Coins;291604982;145802491;vend3;comp3
+2026-12-05 09:31;Item;Fragmento de Bicicleta;2;Gemas;1764;882;vendG3;compG3
+2026-12-05 10:43;Item;Fragmento de Bicicleta;2;Coins;302383998;151191999;vend1;comp1
+2026-12-05 10:44;Item;Fragmento de Bicicleta;2;Gemas;1826;913;vendG1;compG1
+2026-12-05 11:29;Item;Fragmento de Bicicleta;2;Coins;300648780;150324390;vend0;comp0
+2026-12-05 11:30;Item;Fragmento de Bicicleta;2;Gemas;1836;918;vendG0;compG0
+2026-12-05 16:26;Item;Fragmento de Chave;1;Coins;157584573;157584573;vend3;comp3
+2026-12-05 16:27;Item;Fragmento de Chave;1;Gemas;994;994;vendG3;compG3
+2026-12-05 19:20;Item;Fragmento de Chave;1;Coins;162566852;162566852;vend2;comp2
+2026-12-05 19:21;Item;Fragmento de Chave;1;Gemas;971;971;vendG2;compG2
+2026-12-05 21:06;Item;Boss Token;10;Coins;38883780;3888378;vend0;comp0
+2026-12-05 21:07;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-05 22:54;Item;Boss Token;10;Coins;41524190;4152419;vend2;comp2
+2026-12-05 22:55;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-06 07:33;Item;Boss Token;10;Coins;41168760;4116876;vend2;comp2
+2026-12-06 07:34;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-06 07:35;Item;Fragmento de Bicicleta;1;Coins;148406799;148406799;vend0;comp0
+2026-12-06 07:36;Item;Fragmento de Bicicleta;1;Gemas;912;912;vendG0;compG0
+2026-12-06 07:41;Item;Fragmento de Bicicleta;2;Coins;305724860;152862430;vend1;comp1
+2026-12-06 07:42;Item;Fragmento de Bicicleta;2;Gemas;1782;891;vendG1;compG1
+2026-12-06 08:37;Item;Boss Token;10;Coins;41554580;4155458;vend3;comp3
+2026-12-06 08:38;Item;Boss Token;10;Gemas;250;25;vendG3;compG3
+2026-12-06 10:42;Item;Fragmento de Bicicleta;1;Coins;144763085;144763085;vend2;comp2
+2026-12-06 10:43;Item;Fragmento de Bicicleta;1;Gemas;893;893;vendG2;compG2
+2026-12-06 11:19;Item;Fragmento de Chave;2;Coins;329280942;164640471;vend1;comp1
+2026-12-06 11:20;Item;Fragmento de Chave;2;Gemas;1846;923;vendG1;compG1
+2026-12-06 16:58;Item;Boss Token;10;Coins;38537720;3853772;vend1;comp1
+2026-12-06 16:59;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-06 18:29;Item;Fragmento de Bicicleta;2;Coins;291911458;145955729;vend3;comp3
+2026-12-06 18:30;Item;Fragmento de Bicicleta;2;Gemas;1774;887;vendG3;compG3
+2026-12-06 19:03;Item;Fragmento de Chave;1;Coins;158886188;158886188;vend2;comp2
+2026-12-06 19:04;Item;Fragmento de Chave;1;Gemas;957;957;vendG2;compG2
+2026-12-06 19:56;Item;Fragmento de Chave;1;Coins;158331124;158331124;vend3;comp3
+2026-12-06 19:57;Item;Fragmento de Chave;1;Gemas;922;922;vendG3;compG3
+2026-12-06 21:02;Item;Fragmento de Chave;1;Coins;165560437;165560437;vend0;comp0
+2026-12-06 21:03;Item;Fragmento de Chave;1;Gemas;990;990;vendG0;compG0
+2026-12-06 22:52;Item;Boss Token;10;Coins;40430290;4043029;vend0;comp0
+2026-12-06 22:53;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-07 04:16;Item;Fragmento de Bicicleta;2;Coins;304939294;152469647;vend1;comp1
+2026-12-07 04:17;Item;Fragmento de Bicicleta;2;Gemas;1774;887;vendG1;compG1
+2026-12-07 08:19;Item;Fragmento de Chave;2;Coins;326957644;163478822;vend3;comp3
+2026-12-07 08:20;Item;Fragmento de Chave;2;Gemas;1964;982;vendG3;compG3
+2026-12-07 12:26;Item;Boss Token;10;Coins;41425880;4142588;vend1;comp1
+2026-12-07 12:27;Item;Boss Token;10;Gemas;250;25;vendG1;compG1
+2026-12-07 12:55;Item;Boss Token;10;Coins;41373420;4137342;vend0;comp0
+2026-12-07 12:56;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-12-07 13:05;Item;Boss Token;10;Coins;39678670;3967867;vend3;comp3
+2026-12-07 13:06;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-07 13:49;Item;Fragmento de Chave;2;Coins;330366588;165183294;vend0;comp0
+2026-12-07 13:50;Item;Fragmento de Chave;2;Gemas;1890;945;vendG0;compG0
+2026-12-07 16:13;Item;Boss Token;10;Coins;41311210;4131121;vend2;comp2
+2026-12-07 16:14;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-07 16:19;Item;Fragmento de Bicicleta;2;Coins;307601362;153800681;vend0;comp0
+2026-12-07 16:20;Item;Fragmento de Bicicleta;2;Gemas;1842;921;vendG0;compG0
+2026-12-07 16:56;Item;Fragmento de Bicicleta;2;Coins;296177234;148088617;vend2;comp2
+2026-12-07 16:57;Item;Fragmento de Bicicleta;2;Gemas;1838;919;vendG2;compG2
+2026-12-07 21:46;Item;Fragmento de Bicicleta;2;Coins;301876404;150938202;vend3;comp3
+2026-12-07 21:47;Item;Fragmento de Bicicleta;2;Gemas;1762;881;vendG3;compG3
+2026-12-07 21:59;Item;Fragmento de Chave;1;Coins;155943281;155943281;vend2;comp2
+2026-12-07 22:00;Item;Fragmento de Chave;1;Gemas;974;974;vendG2;compG2
+2026-12-07 22:43;Item;Fragmento de Chave;2;Coins;319503480;159751740;vend1;comp1
+2026-12-07 22:44;Item;Fragmento de Chave;2;Gemas;1850;925;vendG1;compG1
+2026-12-08 03:11;Item;Fragmento de Chave;1;Coins;162020829;162020829;vend1;comp1
+2026-12-08 03:12;Item;Fragmento de Chave;1;Gemas;940;940;vendG1;compG1
+2026-12-08 04:38;Item;Fragmento de Bicicleta;1;Coins;148866148;148866148;vend3;comp3
+2026-12-08 04:39;Item;Fragmento de Bicicleta;1;Gemas;917;917;vendG3;compG3
+2026-12-08 06:40;Item;Boss Token;10;Coins;39416440;3941644;vend1;comp1
+2026-12-08 06:41;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-08 07:27;Item;Fragmento de Chave;2;Coins;318083950;159041975;vend0;comp0
+2026-12-08 07:28;Item;Fragmento de Chave;2;Gemas;1988;994;vendG0;compG0
+2026-12-08 07:46;Item;Fragmento de Bicicleta;2;Coins;303200282;151600141;vend1;comp1
+2026-12-08 07:47;Item;Fragmento de Bicicleta;2;Gemas;1832;916;vendG1;compG1
+2026-12-08 09:26;Item;Fragmento de Chave;2;Coins;328668200;164334100;vend3;comp3
+2026-12-08 09:27;Item;Fragmento de Chave;2;Gemas;1858;929;vendG3;compG3
+2026-12-08 10:35;Item;Fragmento de Bicicleta;2;Coins;290018134;145009067;vend2;comp2
+2026-12-08 10:36;Item;Fragmento de Bicicleta;2;Gemas;1842;921;vendG2;compG2
+2026-12-08 11:35;Item;Fragmento de Chave;1;Coins;160568407;160568407;vend2;comp2
+2026-12-08 11:36;Item;Fragmento de Chave;1;Gemas;953;953;vendG2;compG2
+2026-12-08 13:03;Item;Fragmento de Bicicleta;2;Coins;305598138;152799069;vend0;comp0
+2026-12-08 13:04;Item;Fragmento de Bicicleta;2;Gemas;1778;889;vendG0;compG0
+2026-12-08 16:04;Item;Boss Token;10;Coins;40991880;4099188;vend2;comp2
+2026-12-08 16:05;Item;Boss Token;10;Gemas;230;23;vendG2;compG2
+2026-12-08 19:08;Item;Boss Token;10;Coins;41154460;4115446;vend0;comp0
+2026-12-08 19:09;Item;Boss Token;10;Gemas;230;23;vendG0;compG0
+2026-12-08 20:04;Item;Boss Token;10;Coins;39896110;3989611;vend3;comp3
+2026-12-08 20:05;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-09 05:06;Item;Fragmento de Chave;1;Coins;156874503;156874503;vend3;comp3
+2026-12-09 05:07;Item;Fragmento de Chave;1;Gemas;927;927;vendG3;compG3
+2026-12-09 09:33;Item;Fragmento de Bicicleta;1;Coins;146217333;146217333;vend2;comp2
+2026-12-09 09:34;Item;Fragmento de Bicicleta;1;Gemas;906;906;vendG2;compG2
+2026-12-09 09:55;Item;Fragmento de Chave;2;Coins;319219580;159609790;vend1;comp1
+2026-12-09 09:56;Item;Fragmento de Chave;2;Gemas;1898;949;vendG1;compG1
+2026-12-09 12:43;Item;Fragmento de Bicicleta;1;Coins;153641603;153641603;vend1;comp1
+2026-12-09 12:44;Item;Fragmento de Bicicleta;1;Gemas;931;931;vendG1;compG1
+2026-12-09 13:12;Item;Boss Token;10;Coins;40673590;4067359;vend0;comp0
+2026-12-09 13:13;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-12-09 13:43;Item;Boss Token;10;Coins;38569550;3856955;vend3;comp3
+2026-12-09 13:44;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-09 14:00;Item;Boss Token;10;Coins;41221000;4122100;vend2;comp2
+2026-12-09 14:01;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-09 18:29;Item;Fragmento de Bicicleta;1;Coins;149218747;149218747;vend3;comp3
+2026-12-09 18:30;Item;Fragmento de Bicicleta;1;Gemas;876;876;vendG3;compG3
+2026-12-09 20:54;Item;Fragmento de Chave;1;Coins;162411521;162411521;vend0;comp0
+2026-12-09 20:55;Item;Fragmento de Chave;1;Gemas;994;994;vendG0;compG0
+2026-12-09 20:57;Item;Fragmento de Bicicleta;2;Coins;289526776;144763388;vend0;comp0
+2026-12-09 20:58;Item;Fragmento de Bicicleta;2;Gemas;1818;909;vendG0;compG0
+2026-12-09 21:16;Item;Fragmento de Chave;1;Coins;160920575;160920575;vend2;comp2
+2026-12-09 21:17;Item;Fragmento de Chave;1;Gemas;969;969;vendG2;compG2
+2026-12-09 21:21;Item;Boss Token;10;Coins;40862780;4086278;vend1;comp1
+2026-12-09 21:22;Item;Boss Token;10;Gemas;250;25;vendG1;compG1
+2026-12-10 04:01;Item;Fragmento de Bicicleta;2;Coins;296879550;148439775;vend3;comp3
+2026-12-10 04:02;Item;Fragmento de Bicicleta;2;Gemas;1800;900;vendG3;compG3
+2026-12-10 06:49;Item;Fragmento de Bicicleta;1;Coins;148409214;148409214;vend0;comp0
+2026-12-10 06:50;Item;Fragmento de Bicicleta;1;Gemas;921;921;vendG0;compG0
+2026-12-10 07:13;Item;Fragmento de Chave;1;Coins;157796922;157796922;vend2;comp2
+2026-12-10 07:14;Item;Fragmento de Chave;1;Gemas;950;950;vendG2;compG2
+2026-12-10 08:49;Item;Boss Token;10;Coins;41199500;4119950;vend3;comp3
+2026-12-10 08:50;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-10 09:02;Item;Fragmento de Bicicleta;2;Coins;294924932;147462466;vend2;comp2
+2026-12-10 09:03;Item;Fragmento de Bicicleta;2;Gemas;1754;877;vendG2;compG2
+2026-12-10 09:26;Item;Fragmento de Bicicleta;1;Coins;150107397;150107397;vend1;comp1
+2026-12-10 09:27;Item;Fragmento de Bicicleta;1;Gemas;920;920;vendG1;compG1
+2026-12-10 10:19;Item;Boss Token;10;Coins;41425990;4142599;vend1;comp1
+2026-12-10 10:20;Item;Boss Token;10;Gemas;250;25;vendG1;compG1
+2026-12-10 10:35;Item;Fragmento de Chave;2;Coins;309694150;154847075;vend0;comp0
+2026-12-10 10:36;Item;Fragmento de Chave;2;Gemas;1852;926;vendG0;compG0
+2026-12-10 16:18;Item;Boss Token;10;Coins;40101560;4010156;vend0;comp0
+2026-12-10 16:19;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-10 17:45;Item;Fragmento de Chave;2;Coins;328377368;164188684;vend1;comp1
+2026-12-10 17:46;Item;Fragmento de Chave;2;Gemas;1992;996;vendG1;compG1
+2026-12-10 21:09;Item;Fragmento de Chave;1;Coins;156089753;156089753;vend3;comp3
+2026-12-10 21:10;Item;Fragmento de Chave;1;Gemas;930;930;vendG3;compG3
+2026-12-10 21:29;Item;Boss Token;10;Coins;41362890;4136289;vend2;comp2
+2026-12-10 21:30;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-11 03:22;Item;Fragmento de Chave;1;Coins;156834096;156834096;vend0;comp0
+2026-12-11 03:23;Item;Fragmento de Chave;1;Gemas;967;967;vendG0;compG0
+2026-12-11 05:37;Item;Fragmento de Chave;2;Coins;327615492;163807746;vend2;comp2
+2026-12-11 05:38;Item;Fragmento de Chave;2;Gemas;1844;922;vendG2;compG2
+2026-12-11 07:16;Item;Fragmento de Bicicleta;2;Coins;307918756;153959378;vend0;comp0
+2026-12-11 07:17;Item;Fragmento de Bicicleta;2;Gemas;1776;888;vendG0;compG0
+2026-12-11 07:23;Item;Fragmento de Bicicleta;1;Coins;146587484;146587484;vend2;comp2
+2026-12-11 07:24;Item;Fragmento de Bicicleta;1;Gemas;895;895;vendG2;compG2
+2026-12-11 12:58;Item;Fragmento de Chave;2;Coins;328001632;164000816;vend1;comp1
+2026-12-11 12:59;Item;Fragmento de Chave;2;Gemas;1850;925;vendG1;compG1
+2026-12-11 13:44;Item;Fragmento de Chave;1;Coins;160132717;160132717;vend3;comp3
+2026-12-11 13:45;Item;Fragmento de Chave;1;Gemas;926;926;vendG3;compG3
+2026-12-11 14:08;Item;Boss Token;10;Coins;41217030;4121703;vend2;comp2
+2026-12-11 14:09;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-11 16:05;Item;Boss Token;10;Coins;38413820;3841382;vend3;comp3
+2026-12-11 16:06;Item;Boss Token;10;Gemas;230;23;vendG3;compG3
+2026-12-11 18:12;Item;Fragmento de Bicicleta;2;Coins;304981142;152490571;vend3;comp3
+2026-12-11 18:13;Item;Fragmento de Bicicleta;2;Gemas;1778;889;vendG3;compG3
+2026-12-11 19:49;Item;Boss Token;10;Coins;41068880;4106888;vend0;comp0
+2026-12-11 19:50;Item;Boss Token;10;Gemas;230;23;vendG0;compG0
+2026-12-11 20:05;Item;Boss Token;10;Coins;40185380;4018538;vend1;comp1
+2026-12-11 20:06;Item;Boss Token;10;Gemas;250;25;vendG1;compG1
+2026-12-11 20:18;Item;Fragmento de Bicicleta;1;Coins;144713435;144713435;vend1;comp1
+2026-12-11 20:19;Item;Fragmento de Bicicleta;1;Gemas;866;866;vendG1;compG1
+2026-12-12 03:15;Item;Fragmento de Chave;2;Coins;327287952;163643976;vend0;comp0
+2026-12-12 03:16;Item;Fragmento de Chave;2;Gemas;1978;989;vendG0;compG0
+2026-12-12 06:51;Item;Boss Token;10;Coins;38459180;3845918;vend0;comp0
+2026-12-12 06:52;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-12 07:38;Item;Fragmento de Chave;1;Coins;154705956;154705956;vend2;comp2
+2026-12-12 07:39;Item;Fragmento de Chave;1;Gemas;985;985;vendG2;compG2
+2026-12-12 09:30;Item;Fragmento de Chave;1;Coins;164476878;164476878;vend1;comp1
+2026-12-12 09:31;Item;Fragmento de Chave;1;Gemas;957;957;vendG1;compG1
+2026-12-12 12:44;Item;Fragmento de Bicicleta;2;Coins;306410578;153205289;vend1;comp1
+2026-12-12 12:45;Item;Fragmento de Bicicleta;2;Gemas;1786;893;vendG1;compG1
+2026-12-12 13:12;Item;Fragmento de Bicicleta;2;Coins;288145522;144072761;vend3;comp3
+2026-12-12 13:13;Item;Fragmento de Bicicleta;2;Gemas;1764;882;vendG3;compG3
+2026-12-12 13:44;Item;Fragmento de Bicicleta;2;Coins;308781800;154390900;vend0;comp0
+2026-12-12 13:45;Item;Fragmento de Bicicleta;2;Gemas;1796;898;vendG0;compG0
+2026-12-12 16:06;Item;Boss Token;10;Coins;40192530;4019253;vend1;comp1
+2026-12-12 16:07;Item;Boss Token;10;Gemas;230;23;vendG1;compG1
+2026-12-12 17:39;Item;Boss Token;10;Coins;39280110;3928011;vend3;comp3
+2026-12-12 17:40;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-12 20:04;Item;Fragmento de Chave;1;Coins;156287432;156287432;vend3;comp3
+2026-12-12 20:05;Item;Fragmento de Chave;1;Gemas;939;939;vendG3;compG3
+2026-12-12 21:21;Item;Boss Token;10;Coins;38534720;3853472;vend2;comp2
+2026-12-12 21:22;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-12 21:33;Item;Fragmento de Bicicleta;2;Coins;291905418;145952709;vend2;comp2
+2026-12-12 21:34;Item;Fragmento de Bicicleta;2;Gemas;1748;874;vendG2;compG2
+2026-12-13 03:05;Item;Fragmento de Chave;2;Coins;323241974;161620987;vend0;comp0
+2026-12-13 03:06;Item;Fragmento de Chave;2;Gemas;1900;950;vendG0;compG0
+2026-12-13 08:30;Item;Boss Token;10;Coins;39008410;3900841;vend3;comp3
+2026-12-13 08:31;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-13 09:24;Item;Boss Token;10;Coins;39515920;3951592;vend2;comp2
+2026-12-13 09:25;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-13 11:31;Item;Fragmento de Bicicleta;1;Coins;149616129;149616129;vend0;comp0
+2026-12-13 11:32;Item;Fragmento de Bicicleta;1;Gemas;892;892;vendG0;compG0
+2026-12-13 11:44;Item;Boss Token;10;Coins;38685100;3868510;vend1;comp1
+2026-12-13 11:45;Item;Boss Token;10;Gemas;230;23;vendG1;compG1
+2026-12-13 12:00;Item;Boss Token;10;Coins;40793710;4079371;vend0;comp0
+2026-12-13 12:01;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-13 13:35;Item;Fragmento de Bicicleta;2;Coins;308830798;154415399;vend2;comp2
+2026-12-13 13:36;Item;Fragmento de Bicicleta;2;Gemas;1854;927;vendG2;compG2
+2026-12-13 15:50;Item;Fragmento de Chave;1;Coins;165670149;165670149;vend3;comp3
+2026-12-13 15:51;Item;Fragmento de Chave;1;Gemas;993;993;vendG3;compG3
+2026-12-13 16:41;Item;Fragmento de Bicicleta;2;Coins;301913622;150956811;vend3;comp3
+2026-12-13 16:42;Item;Fragmento de Bicicleta;2;Gemas;1824;912;vendG3;compG3
+2026-12-13 17:34;Item;Fragmento de Chave;2;Coins;320042266;160021133;vend2;comp2
+2026-12-13 17:35;Item;Fragmento de Chave;2;Gemas;1884;942;vendG2;compG2
+2026-12-13 19:30;Item;Fragmento de Bicicleta;2;Coins;295245452;147622726;vend1;comp1
+2026-12-13 19:31;Item;Fragmento de Bicicleta;2;Gemas;1838;919;vendG1;compG1
+2026-12-13 22:58;Item;Fragmento de Chave;2;Coins;329916006;164958003;vend1;comp1
+2026-12-13 22:59;Item;Fragmento de Chave;2;Gemas;1968;984;vendG1;compG1
+2026-12-14 10:11;Item;Boss Token;10;Coins;40158780;4015878;vend0;comp0
+2026-12-14 10:12;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-12-14 11:19;Item;Fragmento de Bicicleta;2;Coins;297376200;148688100;vend1;comp1
+2026-12-14 11:20;Item;Fragmento de Bicicleta;2;Gemas;1824;912;vendG1;compG1
+2026-12-14 13:39;Item;Fragmento de Chave;2;Coins;315387494;157693747;vend3;comp3
+2026-12-14 13:40;Item;Fragmento de Chave;2;Gemas;1920;960;vendG3;compG3
+2026-12-14 14:00;Item;Fragmento de Bicicleta;1;Coins;148282947;148282947;vend2;comp2
+2026-12-14 14:01;Item;Fragmento de Bicicleta;1;Gemas;896;896;vendG2;compG2
+2026-12-14 16:16;Item;Fragmento de Chave;1;Coins;163466419;163466419;vend0;comp0
+2026-12-14 16:17;Item;Fragmento de Chave;1;Gemas;994;994;vendG0;compG0
+2026-12-14 19:37;Item;Fragmento de Chave;2;Coins;316919802;158459901;vend2;comp2
+2026-12-14 19:38;Item;Fragmento de Chave;2;Gemas;1996;998;vendG2;compG2
+2026-12-14 20:05;Item;Fragmento de Chave;2;Coins;310800992;155400496;vend1;comp1
+2026-12-14 20:06;Item;Fragmento de Chave;2;Gemas;1958;979;vendG1;compG1
+2026-12-14 20:23;Item;Boss Token;10;Coins;38812820;3881282;vend1;comp1
+2026-12-14 20:24;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-14 20:26;Item;Boss Token;10;Coins;38636270;3863627;vend2;comp2
+2026-12-14 20:27;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-14 20:41;Item;Fragmento de Bicicleta;1;Coins;151110474;151110474;vend3;comp3
+2026-12-14 20:42;Item;Fragmento de Bicicleta;1;Gemas;915;915;vendG3;compG3
+2026-12-14 22:21;Item;Fragmento de Bicicleta;2;Coins;300640684;150320342;vend0;comp0
+2026-12-14 22:22;Item;Fragmento de Bicicleta;2;Gemas;1782;891;vendG0;compG0
+2026-12-14 22:57;Item;Boss Token;10;Coins;40282860;4028286;vend3;comp3
+2026-12-14 22:58;Item;Boss Token;10;Gemas;250;25;vendG3;compG3
+2026-12-15 03:28;Item;Boss Token;10;Coins;40873840;4087384;vend3;comp3
+2026-12-15 03:29;Item;Boss Token;10;Gemas;250;25;vendG3;compG3
+2026-12-15 07:05;Item;Fragmento de Bicicleta;1;Coins;155091125;155091125;vend3;comp3
+2026-12-15 07:06;Item;Fragmento de Bicicleta;1;Gemas;911;911;vendG3;compG3
+2026-12-15 10:48;Item;Fragmento de Bicicleta;2;Coins;289256938;144628469;vend0;comp0
+2026-12-15 10:49;Item;Fragmento de Bicicleta;2;Gemas;1822;911;vendG0;compG0
+2026-12-15 13:41;Item;Fragmento de Chave;1;Coins;159813612;159813612;vend3;comp3
+2026-12-15 13:42;Item;Fragmento de Chave;1;Gemas;968;968;vendG3;compG3
+2026-12-15 14:23;Item;Fragmento de Chave;2;Coins;326147602;163073801;vend0;comp0
+2026-12-15 14:24;Item;Fragmento de Chave;2;Gemas;1942;971;vendG0;compG0
+2026-12-15 15:36;Item;Boss Token;10;Coins;40112550;4011255;vend2;comp2
+2026-12-15 15:37;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-15 15:58;Item;Boss Token;10;Coins;40050640;4005064;vend0;comp0
+2026-12-15 15:59;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-12-15 17:16;Item;Fragmento de Bicicleta;2;Coins;305624146;152812073;vend1;comp1
+2026-12-15 17:17;Item;Fragmento de Bicicleta;2;Gemas;1736;868;vendG1;compG1
+2026-12-15 17:24;Item;Fragmento de Chave;2;Coins;330558944;165279472;vend2;comp2
+2026-12-15 17:25;Item;Fragmento de Chave;2;Gemas;1912;956;vendG2;compG2
+2026-12-15 19:41;Item;Fragmento de Bicicleta;2;Coins;306210416;153105208;vend2;comp2
+2026-12-15 19:42;Item;Fragmento de Bicicleta;2;Gemas;1832;916;vendG2;compG2
+2026-12-15 19:46;Item;Boss Token;10;Coins;40210410;4021041;vend1;comp1
+2026-12-15 19:47;Item;Boss Token;10;Gemas;230;23;vendG1;compG1
+2026-12-15 20:42;Item;Fragmento de Chave;2;Coins;329546554;164773277;vend1;comp1
+2026-12-15 20:43;Item;Fragmento de Chave;2;Gemas;1984;992;vendG1;compG1
+2026-12-16 05:19;Item;Boss Token;10;Coins;40108740;4010874;vend1;comp1
+2026-12-16 05:20;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-16 09:09;Item;Fragmento de Bicicleta;1;Coins;153321437;153321437;vend0;comp0
+2026-12-16 09:10;Item;Fragmento de Bicicleta;1;Gemas;928;928;vendG0;compG0
+2026-12-16 11:44;Item;Fragmento de Chave;1;Coins;160613805;160613805;vend1;comp1
+2026-12-16 11:44;Item;Fragmento de Bicicleta;2;Coins;310889822;155444911;vend2;comp2
+2026-12-16 11:45;Item;Fragmento de Chave;1;Gemas;964;964;vendG1;compG1
+2026-12-16 11:45;Item;Fragmento de Bicicleta;2;Gemas;1796;898;vendG2;compG2
+2026-12-16 13:24;Item;Fragmento de Chave;2;Coins;311578172;155789086;vend0;comp0
+2026-12-16 13:25;Item;Fragmento de Chave;2;Gemas;1888;944;vendG0;compG0
+2026-12-16 13:28;Item;Fragmento de Bicicleta;1;Coins;147322282;147322282;vend1;comp1
+2026-12-16 13:29;Item;Fragmento de Bicicleta;1;Gemas;927;927;vendG1;compG1
+2026-12-16 15:30;Item;Boss Token;10;Coins;39259440;3925944;vend0;comp0
+2026-12-16 15:31;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-16 16:32;Item;Fragmento de Bicicleta;1;Coins;151368777;151368777;vend3;comp3
+2026-12-16 16:33;Item;Fragmento de Bicicleta;1;Gemas;864;864;vendG3;compG3
+2026-12-16 16:44;Item;Boss Token;10;Coins;41463790;4146379;vend3;comp3
+2026-12-16 16:45;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-16 17:48;Item;Fragmento de Chave;1;Coins;162761658;162761658;vend3;comp3
+2026-12-16 17:49;Item;Fragmento de Chave;1;Gemas;929;929;vendG3;compG3
+2026-12-16 19:20;Item;Boss Token;10;Coins;40138630;4013863;vend2;comp2
+2026-12-16 19:21;Item;Boss Token;10;Gemas;250;25;vendG2;compG2
+2026-12-16 20:17;Item;Fragmento de Chave;1;Coins;161339348;161339348;vend2;comp2
+2026-12-16 20:18;Item;Fragmento de Chave;1;Gemas;978;978;vendG2;compG2
+2026-12-17 03:01;Item;Fragmento de Bicicleta;2;Coins;290468932;145234466;vend1;comp1
+2026-12-17 03:02;Item;Fragmento de Bicicleta;2;Gemas;1784;892;vendG1;compG1
+2026-12-17 04:41;Item;Boss Token;10;Coins;39470000;3947000;vend0;comp0
+2026-12-17 04:42;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-17 06:48;Item;Fragmento de Bicicleta;1;Coins;146037878;146037878;vend3;comp3
+2026-12-17 06:49;Item;Fragmento de Bicicleta;1;Gemas;902;902;vendG3;compG3
+2026-12-17 06:57;Item;Fragmento de Chave;2;Coins;325959366;162979683;vend1;comp1
+2026-12-17 06:58;Item;Fragmento de Chave;2;Gemas;1878;939;vendG1;compG1
+2026-12-17 08:10;Item;Fragmento de Bicicleta;2;Coins;293055184;146527592;vend2;comp2
+2026-12-17 08:11;Item;Fragmento de Bicicleta;2;Gemas;1734;867;vendG2;compG2
+2026-12-17 09:15;Item;Boss Token;10;Coins;40081050;4008105;vend3;comp3
+2026-12-17 09:16;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-17 14:44;Item;Fragmento de Chave;2;Coins;329937562;164968781;vend2;comp2
+2026-12-17 14:45;Item;Fragmento de Chave;2;Gemas;1890;945;vendG2;compG2
+2026-12-17 16:03;Item;Fragmento de Chave;2;Coins;308653022;154326511;vend3;comp3
+2026-12-17 16:04;Item;Fragmento de Chave;2;Gemas;1932;966;vendG3;compG3
+2026-12-17 17:42;Item;Fragmento de Bicicleta;2;Coins;309422572;154711286;vend0;comp0
+2026-12-17 17:43;Item;Fragmento de Bicicleta;2;Gemas;1860;930;vendG0;compG0
+2026-12-17 18:05;Item;Boss Token;10;Coins;40825370;4082537;vend1;comp1
+2026-12-17 18:06;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-17 19:17;Item;Boss Token;10;Coins;38908070;3890807;vend2;comp2
+2026-12-17 19:18;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-17 20:22;Item;Fragmento de Chave;2;Coins;315170442;157585221;vend0;comp0
+2026-12-17 20:23;Item;Fragmento de Chave;2;Gemas;1934;967;vendG0;compG0
+2026-12-18 03:41;Item;Fragmento de Chave;2;Coins;331608156;165804078;vend2;comp2
+2026-12-18 03:42;Item;Fragmento de Chave;2;Gemas;1866;933;vendG2;compG2
+2026-12-18 07:42;Item;Fragmento de Chave;1;Coins;153864972;153864972;vend0;comp0
+2026-12-18 07:43;Item;Fragmento de Chave;1;Gemas;992;992;vendG0;compG0
+2026-12-18 08:13;Item;Boss Token;10;Coins;40118690;4011869;vend2;comp2
+2026-12-18 08:14;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-18 09:51;Item;Fragmento de Chave;1;Coins;166150020;166150020;vend1;comp1
+2026-12-18 09:52;Item;Fragmento de Chave;1;Gemas;933;933;vendG1;compG1
+2026-12-18 10:01;Item;Boss Token;10;Coins;40764020;4076402;vend1;comp1
+2026-12-18 10:02;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-18 11:17;Item;Fragmento de Bicicleta;2;Coins;302507234;151253617;vend3;comp3
+2026-12-18 11:18;Item;Fragmento de Bicicleta;2;Gemas;1856;928;vendG3;compG3
+2026-12-18 11:52;Item;Boss Token;10;Coins;39948760;3994876;vend0;comp0
+2026-12-18 11:53;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-18 16:53;Item;Boss Token;10;Coins;41538560;4153856;vend3;comp3
+2026-12-18 16:54;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-18 18:40;Item;Fragmento de Bicicleta;2;Coins;307391740;153695870;vend0;comp0
+2026-12-18 18:41;Item;Fragmento de Bicicleta;2;Gemas;1792;896;vendG0;compG0
+2026-12-18 18:58;Item;Fragmento de Bicicleta;1;Coins;150336797;150336797;vend1;comp1
+2026-12-18 18:59;Item;Fragmento de Bicicleta;1;Gemas;915;915;vendG1;compG1
+2026-12-18 20:36;Item;Fragmento de Bicicleta;2;Coins;311187224;155593612;vend2;comp2
+2026-12-18 20:37;Item;Fragmento de Bicicleta;2;Gemas;1802;901;vendG2;compG2
+2026-12-18 21:11;Item;Fragmento de Chave;1;Coins;163220666;163220666;vend3;comp3
+2026-12-18 21:12;Item;Fragmento de Chave;1;Gemas;962;962;vendG3;compG3
+2026-12-19 05:28;Item;Boss Token;10;Coins;35844650;3584465;vend2;comp2
+2026-12-19 05:29;Item;Boss Token;10;Gemas;230;23;vendG2;compG2
+2026-12-19 05:40;Item;Boss Token;10;Coins;34734500;3473450;vend1;comp1
+2026-12-19 05:41;Item;Boss Token;10;Gemas;250;25;vendG1;compG1
+2026-12-19 10:13;Item;Boss Token;10;Coins;33829150;3382915;vend3;comp3
+2026-12-19 10:14;Item;Boss Token;10;Gemas;230;23;vendG3;compG3
+2026-12-19 12:45;Item;Fragmento de Chave;1;Coins;135737838;135737838;vend0;comp0
+2026-12-19 12:46;Item;Fragmento de Chave;1;Gemas;991;991;vendG0;compG0
+2026-12-19 13:54;Item;Fragmento de Bicicleta;2;Coins;273043620;136521810;vend3;comp3
+2026-12-19 13:55;Item;Fragmento de Bicicleta;2;Gemas;1740;870;vendG3;compG3
+2026-12-19 15:29;Item;Fragmento de Bicicleta;1;Coins;132075738;132075738;vend1;comp1
+2026-12-19 15:30;Item;Fragmento de Bicicleta;1;Gemas;897;897;vendG1;compG1
+2026-12-19 16:46;Item;Fragmento de Chave;2;Coins;275720034;137860017;vend3;comp3
+2026-12-19 16:47;Item;Fragmento de Chave;2;Gemas;1874;937;vendG3;compG3
+2026-12-19 18:52;Item;Fragmento de Bicicleta;2;Coins;262048552;131024276;vend2;comp2
+2026-12-19 18:53;Item;Fragmento de Bicicleta;2;Gemas;1870;935;vendG2;compG2
+2026-12-19 20:40;Item;Fragmento de Bicicleta;2;Coins;274186222;137093111;vend0;comp0
+2026-12-19 20:41;Item;Fragmento de Bicicleta;2;Gemas;1768;884;vendG0;compG0
+2026-12-19 21:27;Item;Fragmento de Chave;2;Coins;274429636;137214818;vend1;comp1
+2026-12-19 21:28;Item;Fragmento de Chave;2;Gemas;1938;969;vendG1;compG1
+2026-12-19 21:50;Item;Fragmento de Chave;2;Coins;279362532;139681266;vend2;comp2
+2026-12-19 21:51;Item;Fragmento de Chave;2;Gemas;1874;937;vendG2;compG2
+2026-12-19 22:33;Item;Boss Token;10;Coins;34133670;3413367;vend0;comp0
+2026-12-19 22:34;Item;Boss Token;10;Gemas;250;25;vendG0;compG0
+2026-12-20 04:43;Item;Boss Token;10;Coins;35807940;3580794;vend3;comp3
+2026-12-20 04:44;Item;Boss Token;10;Gemas;240;24;vendG3;compG3
+2026-12-20 05:11;Item;Boss Token;10;Coins;34393090;3439309;vend0;comp0
+2026-12-20 05:12;Item;Boss Token;10;Gemas;240;24;vendG0;compG0
+2026-12-20 06:04;Item;Fragmento de Bicicleta;1;Coins;131269258;131269258;vend3;comp3
+2026-12-20 06:05;Item;Fragmento de Bicicleta;1;Gemas;896;896;vendG3;compG3
+2026-12-20 07:25;Item;Fragmento de Bicicleta;1;Coins;134804186;134804186;vend1;comp1
+2026-12-20 07:26;Item;Fragmento de Bicicleta;1;Gemas;878;878;vendG1;compG1
+2026-12-20 10:40;Item;Boss Token;10;Coins;35062150;3506215;vend1;comp1
+2026-12-20 10:41;Item;Boss Token;10;Gemas;240;24;vendG1;compG1
+2026-12-20 10:56;Item;Fragmento de Bicicleta;1;Coins;134418829;134418829;vend2;comp2
+2026-12-20 10:57;Item;Fragmento de Bicicleta;1;Gemas;904;904;vendG2;compG2
+2026-12-20 12:05;Item;Fragmento de Chave;1;Coins;146073112;146073112;vend1;comp1
+2026-12-20 12:06;Item;Fragmento de Chave;1;Gemas;979;979;vendG1;compG1
+2026-12-20 12:27;Item;Fragmento de Bicicleta;1;Coins;128917154;128917154;vend0;comp0
+2026-12-20 12:28;Item;Fragmento de Bicicleta;1;Gemas;885;885;vendG0;compG0
+2026-12-20 16:36;Item;Boss Token;10;Coins;36143640;3614364;vend2;comp2
+2026-12-20 16:37;Item;Boss Token;10;Gemas;240;24;vendG2;compG2
+2026-12-20 16:55;Item;Fragmento de Chave;2;Coins;288162398;144081199;vend2;comp2
+2026-12-20 16:56;Item;Fragmento de Chave;2;Gemas;1892;946;vendG2;compG2
+2026-12-20 17:16;Item;Fragmento de Chave;1;Coins;140600966;140600966;vend3;comp3
+2026-12-20 17:17;Item;Fragmento de Chave;1;Gemas;992;992;vendG3;compG3
+2026-12-20 19:02;Item;Fragmento de Chave;2;Coins;284835654;142417827;vend0;comp0
+2026-12-20 19:03;Item;Fragmento de Chave;2;Gemas;1958;979;vendG0;compG0

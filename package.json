@@ -1,0 +1,13 @@
+{
+  "name": "pokeidle-helper",
+  "version": "2.0.0",
+  "description": "Análise de mercado offline do pokeidle.io a partir do CSV exportado pelo jogo (somente leitura).",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "bin": { "pokeidle-market": "market/cli.mjs" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "market": "node market/cli.mjs"
+  }
+}
