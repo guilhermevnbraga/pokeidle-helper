@@ -2,14 +2,21 @@
 
 > Regras universais (comunicação PT-BR, economia de tokens, verificação honesta, git e handoff) vêm do plugin `ai-kit` (`.ai-kit.json`). Este arquivo guarda **apenas** o que é específico deste projeto.
 
-Extensão Chrome MV3 para [pokeidle.io](https://pokeidle.io/app) (só cliques no DOM, sem API direta, sem visão computacional). O usuário define direção e prioridades; o agente executa estudo do jogo, código, testes, QA no navegador via MCP, docs e git.
+**v2.0:** ferramenta de análise de mercado **offline** do [pokeidle.io](https://pokeidle.io/app) em `market/` (Node, sem dependências): lê só o CSV exportado pelo jogo e acumula histórico local. **Não toca no jogo**: sem cliques, sem script na página, sem ler DOM ou rede, sem MCP no navegador do jogo. Qualquer funcionalidade nova da v2 deve manter isso. O usuário define direção e prioridades; o agente executa código, testes, docs e git.
+
+**v1.0.0 (legado, congelado):** extensão Chrome MV3 (cliques no DOM) arquivada na tag `v1.0.0` e na branch `legacy/v1`. Os arquivos continuam na raiz (`content.js`, `rmt.js`, `deploy/` etc.) porque `deploy/docker-compose.yml` monta a raiz como extensão; **não evolua nem mova** sem decisão do usuário. Os módulos automáticos violam a seção 5 dos termos. Lógica documentada em `docs/legacy/`.
 
 ## Fontes de verdade do domínio
 - Mecânicas, seletores DOM e achados do jogo: `docs/GAME_STUDY.md` (não ler inteiro; usar Grep + intervalo).
 - Armadilhas de Chrome, MCP, MV3, ULTRA e abas ocultas: `docs/BROWSER_QUIRKS.md` (**leia antes de usar o MCP**).
 - Documentação para o usuário final e deploy Proxmox/Docker: `README.md`.
 
-## Arquitetura da extensão (Vanilla JS MV3, sem bundler)
+## Arquitetura da v2.0 (`market/`)
+- `csv.mjs` parser do CSV (formato do exportador público do jogo), `items.mjs`, `fees.mjs`, `stats.mjs`, `radar.mjs` (taxa realizada, rotas, arbitragem), `timing.mjs` (momento bom/esperar), `alerts.mjs`, `history.mjs` (JSON local sem duplicar exports sobrepostos), `report.mjs`, `cli.mjs`.
+- Testes em `tests/market-*.test.mjs`; CSVs de teste gerados por `tests/fixtures/exporter.mjs` (cópia fiel do exportador). Se o exportador do jogo mudar, atualize o fixture e o parser juntos.
+- Só aceite um CSV real do usuário como fonte de verdade para ajustar colunas.
+
+## Arquitetura da extensão legada (Vanilla JS MV3, sem bundler)
 - `manifest.json`: MV3, permissão `alarms`, host `https://pokeidle.io/*` (manter enxuto, sem permissões desnecessárias).
 - `fps.js`: `world: "MAIN"`, `run_at: "document_start"` — limita FPS do `requestAnimationFrame` e duplica timers em Worker para abas ocultas.
 - `types.js`: tabela de tipos e fator de hunt (`PK_TYPES`), exporta via `module.exports` para testes unitários em Node.
@@ -30,7 +37,10 @@ Extensão Chrome MV3 para [pokeidle.io](https://pokeidle.io/app) (só cliques no
 - Extraia lógica pura (cálculos, parsers, decisões) para módulos testáveis em Node (`if (typeof module !== 'undefined') module.exports = ...`).
 - Se faltar dado do DOM do jogo para projetar uma feature, rode `/study-game` primeiro.
 
-## Verificação e QA no navegador
+## Verificação
+- Para a v2.0 basta `node scripts/check.mjs` (sem navegador). A seção abaixo é só do legado e **não deve ser executada** em contas ativas.
+
+## QA no navegador (legado v1)
 - Check local: `node scripts/check.mjs` (sintaxe JS + `manifest.json` + JSONs + `tests/*.test.mjs`). O hook `.githooks/pre-commit` bloqueia commit se falhar.
 - **QA no Chrome via MCP (`chrome-devtools`)** na aba real de `pokeidle.io/app`:
   - Recarregue a extensão (via `reload_extension`; se indisponível, peça ao usuário em `chrome://extensions`) e recarregue a aba do jogo.
